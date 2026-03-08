@@ -6,6 +6,7 @@ import {
   NgOatAvatar,
   NgOatDropdownComponent,
   NgOatDropdown,
+  NgOatThemeSelector,
 } from '@letsprogram/ng-oat';
 import { SbIcon } from '../shared/icons/sb-icons';
 import { MockDataService } from '../core/services/mock-data.service';
@@ -20,6 +21,7 @@ import { MockDataService } from '../core/services/mock-data.service';
     NgOatAvatar,
     NgOatDropdownComponent,
     SbIcon,
+    NgOatThemeSelector,
   ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
@@ -68,9 +70,7 @@ import { MockDataService } from '../core/services/mock-data.service';
       </a>
 
       <div toolbarEnd class="flex items-center gap-1">
-        <ng-oat-button btnStyle="ghost" size="small" [icon]="true" ariaLabel="Search">
-          <sb-icon name="search" [size]="16" />
-        </ng-oat-button>
+        <ng-oat-theme-selector initialTheme="dark" />
 
         <ng-oat-dropdown>
           <button trigger class="ghost bg-transparent">
