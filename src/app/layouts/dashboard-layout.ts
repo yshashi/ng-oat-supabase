@@ -2,10 +2,8 @@ import { Component, ChangeDetectionStrategy, inject } from '@angular/core';
 import { RouterOutlet, RouterLink } from '@angular/router';
 import {
   NgOatToolbar,
-  NgOatButton,
   NgOatAvatar,
   NgOatDropdownComponent,
-  NgOatDropdown,
   NgOatThemeSelector,
 } from '@letsprogram/ng-oat';
 import { SbIcon } from '../shared/icons/sb-icons';
@@ -17,7 +15,6 @@ import { MockDataService } from '../core/services/mock-data.service';
     RouterOutlet,
     RouterLink,
     NgOatToolbar,
-    NgOatButton,
     NgOatAvatar,
     NgOatDropdownComponent,
     SbIcon,
