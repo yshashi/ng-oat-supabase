@@ -123,6 +123,7 @@ export class ProjectLayout {
     { icon: 'lock', label: 'Authentication', route: 'auth/users' },
     { icon: 'folder', label: 'Storage', route: 'storage' },
     { icon: 'zap', label: 'Edge Functions', route: 'editor', disabled: true },
+    { icon: 'file-text', label: 'PDF Viewer', route: 'pdf-viewer' },
     { icon: 'settings', label: 'Project Settings', route: 'settings/general' },
     { icon: 'api', label: 'API Settings', route: 'settings/api' },
   ];

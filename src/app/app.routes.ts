@@ -56,6 +56,11 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./features/project/settings/settings-api').then((m) => m.SettingsApiPage),
       },
+      {
+        path: 'pdf-viewer',
+        loadComponent: () =>
+          import('./features/project/pdf-viewer/pdf-viewer').then((m) => m.PdfViewerPage),
+      },
     ],
   },
   { path: '**', redirectTo: 'projects' },
